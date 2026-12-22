@@ -21,10 +21,13 @@ ESP32 reads a DHT22 and publishes JSON over MQTT, and copes with the network dro
 
 ## Evidence
 Serial log: offline, buffering, reconnect, then buffered readings sent in order.
-![Offline, reconnect and resend](serial.png)
+
+![Offline, reconnect and resend](Screenshot%202026-12-22%20114524.png)
 
 Serial log a minute later: buffer drained (`left=0`), live readings flowing.
-![Back to normal](serial2.png)
+
+![Back to normal](Screenshot%202026-12-22%20114720.png)
 
 HiveMQ web client receiving the readings on the topic.
-![MQTT messages arriving](mqtt.png)
+
+![MQTT messages arriving](Screenshot%202026-12-22%20114801.png)

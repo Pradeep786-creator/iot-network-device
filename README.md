@@ -1,4 +1,4 @@
-# Task 04: Network-connected device
+# Task 03: Network-connected device
 
 ESP32 reads a DHT22 and publishes JSON over MQTT, and copes with the network dropping.
 
